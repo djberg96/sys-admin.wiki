@@ -26,3 +26,12 @@ p Admin.get_user("nobody", :localaccount => true)
 p Admin.get_group("adm")
 p Admin.get_group("adm", :localaccount => true)
 ```
+
+### Available Methods
+
+* Admin.get_login
+* Admin.get_user
+* Admin.get_group
+* Admin.groups
+* Admin.users
+
