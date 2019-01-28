@@ -20,11 +20,11 @@ g = Admin.groups
 
 # Get information about a particular user
 p Admin.get_user("nobody")
-p Admin.get_user("nobody", :localaccount => true)
+p Admin.get_user("nobody", :localaccount => true) # Windows
 
 # Get information about a particular group
 p Admin.get_group("adm")
-p Admin.get_group("adm", :localaccount => true)
+p Admin.get_group("adm", :localaccount => true) # Windows
 ```
 
 ### Available Methods
