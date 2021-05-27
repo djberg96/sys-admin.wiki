@@ -7,8 +7,7 @@ The sys-admin library is a unified, cross platform replacement for the `Etc` mod
 `gem install sys-admin`
 
 ## Synopsis
-
-```
+```ruby
 require 'sys/admin' # or sys-admin
 include Sys
 
