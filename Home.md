@@ -37,3 +37,12 @@ p Admin.get_group("adm", :localaccount => true) # Windows
 ## Unix vs Windows
 
 The Windows versions of each method accept additional arguments that are essentially just properties that are forwarded to the underly WQL query as a way to limit the results.
+
+## Darwin
+
+The `Sys::Admin.users` and `Sys::Admin.get_user` methods accept a `:lastlog` key option. Set this to false if you want to eliminate lastlog information and significantly speed up the method.
+
+```ruby
+Sys::Admin.get_user('joe', :lastlog => false)
+Sys::Admin.users(:lastlog => false)
+```
