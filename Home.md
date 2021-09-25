@@ -38,7 +38,7 @@ p Admin.get_group("adm", :localaccount => true) # Windows
 
 The Windows versions of each method accept additional arguments that are essentially just properties that are forwarded to the underly WQL query as a way to limit the results.
 
-```
+```ruby
 Admin.get_user("nobody", :localaccount => true)
 ```
 
