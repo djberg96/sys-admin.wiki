@@ -34,7 +34,7 @@ p Admin.get_group("adm", :localaccount => true) # Windows
 * Admin.groups
 * Admin.users
 
-## Unix vs Windows
+## Windows
 
 The Windows versions of each method accept additional arguments that are essentially just properties that are forwarded to the underly WQL query as a way to limit the results.
 
